@@ -22,7 +22,8 @@ message ListItemsResponse {
 message GetItemStatsRequest {}
 
 message GetItemStatsResponse {
-  int64 count = 1;
+  int64 total_items = 1;
+  int64 active_items = 2;
 }
 
 enum EventType {
