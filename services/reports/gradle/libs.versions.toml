@@ -7,7 +7,7 @@
 kotlin = "2.3.21"
 # Spring Boot 4 / Spring Framework 7 (ADR-0020): the 6.2.x open-source line
 # ended at 6.2.19, which is affected by CVE-2026-47884 and CVE-2026-47890.
-springBoot = "4.1.2"
+springBoot = "4.2.1"
 dependencyManagement = "1.1.7"
 ktlintPlugin = "14.2.0"
 ktlint = "1.8.0"
@@ -30,7 +30,7 @@ poi = "5.5.1"
 # of iText 4, chosen over lower-level PDFBox for a concise document model and
 # over modern iText 7+ (AGPL) for licence cleanliness. Boot does not manage
 # it, pinned here.
-openpdf = "2.4.0"
+openpdf = "2.4.1"
 
 [libraries]
 logstash-logback-encoder = { module = "net.logstash.logback:logstash-logback-encoder", version.ref = "logstashLogbackEncoder" }
